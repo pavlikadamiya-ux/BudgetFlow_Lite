@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 7.5.1.2 (Windows)"/>
+	<meta name="created" content="2026-06-05T19:51:42.499000000"/>
+	<meta name="changed" content="2026-06-05T19:57:02.921000000"/>
+</head>
+<body lang="ru-RU" dir="ltr"><p>&lt;!DOCTYPE html&gt;</p>
+<p>&lt;html lang=&quot;ru&quot;&gt;</p>
+<p>&lt;head&gt;</p>
+<p>  &lt;meta charset=&quot;UTF-8&quot;&gt;</p>
+<p>  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
+initial-scale=1.0, viewport-fit=cover&quot;&gt;</p>
+<p>  &lt;title&gt;Мои финансы&lt;/title&gt;</p>
+<p>  &lt;link rel=&quot;stylesheet&quot; href=&quot;style.css&quot;&gt;</p>
+<p>  &lt;link rel=&quot;manifest&quot; href=&quot;manifest.json&quot;&gt;</p>
+<p>  &lt;meta name=&quot;theme-color&quot; content=&quot;#4f46e5&quot;&gt;</p>
+<p>  &lt;meta name=&quot;apple-mobile-web-app-capable&quot;
+content=&quot;yes&quot;&gt;</p>
+<p>  &lt;meta name=&quot;apple-mobile-web-app-status-bar-style&quot;
+content=&quot;black-translucent&quot;&gt;</p>
+<p>  &lt;link rel=&quot;apple-touch-icon&quot;
+href=&quot;data:image/svg+xml,%3Csvg
+xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect
+width='100' height='100' fill='%234f46e5'/%3E%3Ctext x='50' y='67'
+font-size='50' text-anchor='middle'
+fill='white'%3E💰%3C/text%3E%3C/svg%3E&quot;&gt;</p>
+<p>  &lt;script src=&quot;script.js&quot; defer&gt;&lt;/script&gt;</p>
+<p>&lt;/head&gt;</p>
+<p>&lt;body&gt;</p>
+<p>  &lt;div class=&quot;app-container&quot;&gt;</p>
+<p>    &lt;header&gt;</p>
+<p>      &lt;h1&gt;💰 Мои финансы&lt;/h1&gt;</p>
+<p>      &lt;button id=&quot;resetBtn&quot; class=&quot;reset-btn&quot;
+aria-label=&quot;Сбросить все данные&quot;&gt;🗑️
+Сброс&lt;/button&gt;</p>
+<p>    &lt;/header&gt;</p>
+<p><br/>
+<br/>
+
+</p>
+<p>    &lt;div class=&quot;balance-card&quot;&gt;</p>
+<p>      &lt;div class=&quot;balance-label&quot;&gt;Баланс&lt;/div&gt;</p>
+<p>      &lt;div class=&quot;balance-amount&quot;
+id=&quot;balanceAmount&quot;&gt;0 ₽&lt;/div&gt;</p>
+<p>      &lt;div class=&quot;income-expense&quot;&gt;</p>
+<p>        &lt;div&gt;&lt;span class=&quot;label&quot;&gt;Доходы&lt;/span&gt;
+&lt;span id=&quot;totalIncome&quot;&gt;0 ₽&lt;/span&gt;&lt;/div&gt;</p>
+<p>        &lt;div&gt;&lt;span class=&quot;label&quot;&gt;Расходы&lt;/span&gt;
+&lt;span id=&quot;totalExpense&quot;&gt;0 ₽&lt;/span&gt;&lt;/div&gt;</p>
+<p>      &lt;/div&gt;</p>
+<p>    &lt;/div&gt;</p>
+<p><br/>
+<br/>
+
+</p>
+<p>    &lt;div class=&quot;form-card&quot;&gt;</p>
+<p>      &lt;h2&gt;➕ Новая операция&lt;/h2&gt;</p>
+<p>      &lt;div class=&quot;form-row&quot;&gt;</p>
+<p>        &lt;input type=&quot;number&quot; id=&quot;amount&quot;
+placeholder=&quot;Сумма&quot; step=&quot;0.01&quot;&gt;</p>
+<p>        &lt;select id=&quot;type&quot;&gt;</p>
+<p>          &lt;option value=&quot;income&quot;&gt;💰
+Доход&lt;/option&gt;</p>
+<p>          &lt;option value=&quot;expense&quot;&gt;💸
+Расход&lt;/option&gt;</p>
+<p>        &lt;/select&gt;</p>
+<p>      &lt;/div&gt;</p>
+<p>      &lt;div class=&quot;form-row&quot;&gt;</p>
+<p>        &lt;input type=&quot;text&quot; id=&quot;category&quot;
+placeholder=&quot;Категория (например, Еда,
+Зарплата)&quot;&gt;</p>
+<p>        &lt;input type=&quot;date&quot; id=&quot;date&quot;&gt;</p>
+<p>      &lt;/div&gt;</p>
+<p>      &lt;div class=&quot;form-row&quot;&gt;</p>
+<p>        &lt;input type=&quot;text&quot; id=&quot;comment&quot;
+placeholder=&quot;Комментарий (необязательно)&quot;&gt;</p>
+<p>      &lt;/div&gt;</p>
+<p>      &lt;button id=&quot;addBtn&quot; class=&quot;add-btn&quot;&gt;➕
+Добавить&lt;/button&gt;</p>
+<p>    &lt;/div&gt;</p>
+<p><br/>
+<br/>
+
+</p>
+<p>    &lt;div class=&quot;transactions-card&quot;&gt;</p>
+<p>      &lt;h2&gt;📋 История операций&lt;/h2&gt;</p>
+<p>      &lt;div id=&quot;transactionsList&quot;
+class=&quot;transactions-list&quot;&gt;</p>
+<p>        &lt;p class=&quot;empty-message&quot;&gt;Пока нет
+операций. Добавьте первую!&lt;/p&gt;</p>
+<p>      &lt;/div&gt;</p>
+<p>    &lt;/div&gt;</p>
+<p>  &lt;/div&gt;</p>
+<p>&lt;/body&gt;</p>
+<p>&lt;/html&gt;</p>
+</body>
+</html>
